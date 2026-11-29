@@ -41,7 +41,7 @@ part of the latest tagged commit is marked as such.
      (https://elpa.gnu.org/packages/ffs.html)
    • Manual: <https://www.shemshak.org/~amin/ffs/ffs.html>
    • NEWS: <https://www.shemshak.org/~amin/ffs/NEWS>
-   • Git repository: <https://git.kelar.org/~bandali/ffs>
+   • Git repository: <https://www.shemshak.org/~amin/ffs>
    • Backronyms: fabulous foolproof slides - for freedom's sake - ffs
      flips slides
 
@@ -164,7 +164,7 @@ following commands in a shell:
      cd ~/.emacs.d/lisp/
 
      # Clone the ffs source repository
-     git clone https://git.kelar.org/~bandali/ffs
+     git clone https://www.shemshak.org/~amin/ffs
 
    Then, in your ‘user-init-file’ (‘init.el’ or equivalent) add:
 
