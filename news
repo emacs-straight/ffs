@@ -11,6 +11,16 @@ please consult the ffs manual:
 https://www.shemshak.org/~amin/ffs/ffs.html
 
 
+* Changes in ffs 0.2.4 (2026-12-04)
+
+** Expand ffs.el Commentary with comparison to a few related packages
+
+This release does not contain any functional changes.  Only the
+package Commentary was updated to mention several other related
+packages, and various URLs relating to the package and its author
+were updated.
+
+
 * Changes in ffs 0.2.3 (2026-09-22)
 
 ** New 'ffs-news' command for viewing ffs NEWS
@@ -93,11 +103,5 @@ value, so if you use a custom 'page-delimiter' be sure to customize
 'ffs-page-delimiter' accordingly.
 
 The new 'ffs-echo-progress' user option controls whether to display in
-echo area the progress through the slides.  When non-nil, changing
-slides will also display the progress through the slides in the echo
-area.  The format of the displayed progress can be customized using
-the new 'ffs-echo-progress-format' user option.
-
-The new 'ffs-edit-display-buffer-alist' user option may be used to
 ...
 ...
