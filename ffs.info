@@ -31,11 +31,11 @@ Copyright © 2022-2026 Free Software Foundation, Inc.
    This manual, written by Amin Bandali, introduces ‘ffs’ and its user
 options, and provides every other piece of information pertinent to it.
 
-   This manual corresponds to ‘ffs’ stable version 0.2.4, released on
-2026-12-04.  Any reference to a newer feature which does not yet form
+   This manual corresponds to ‘ffs’ stable version 0.2.5, released on
+2026-12-08.  Any reference to a newer feature which does not yet form
 part of the latest tagged commit is marked as such.
 
-   Current development target is 0.2.5-git.
+   Current development target is 0.2.6-git.
 
    • Package name (GNU ELPA): ‘ffs’
      (https://elpa.gnu.org/packages/ffs.html)
